@@ -96,28 +96,21 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
       font-weight: 900;
       letter-spacing: -.04em;
       line-height: .92;
       text-transform: uppercase;
     }
 
-    .logo-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 14px;
-      position: relative;
-      background: conic-gradient(from 180deg, var(--cyan), var(--violet), var(--magenta), var(--amber), var(--cyan));
-      box-shadow: 0 0 30px rgba(0,229,255,.25), inset 0 0 0 1px rgba(255,255,255,.35);
-    }
-    .logo-mark::after {
-      content: "";
-      position: absolute;
-      inset: 8px;
-      border-radius: 10px;
-      background: #050608;
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,.22);
+    .logo-img {
+      width: 54px;
+      height: 54px;
+      object-fit: contain;
+      border-radius: 16px;
+      background: #fff;
+      padding: 5px;
+      box-shadow: 0 0 30px rgba(0,154,218,.24), inset 0 0 0 1px rgba(255,255,255,.55);
     }
 
     .brand small {
@@ -419,7 +412,7 @@
   <header class="topbar">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="New Zealand Show Lights home">
-        <span class="logo-mark" aria-hidden="true"></span>
+        <img class="logo-img" src="assets/nzsl-logo.jpg" alt="NZSL logo" width="54" height="54">
         <span>New Zealand<br>Show Lights<small>Production Hire</small></span>
       </a>
       <div class="nav-links" aria-label="Section links">
